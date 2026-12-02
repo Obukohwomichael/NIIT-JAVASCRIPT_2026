@@ -1,0 +1,35 @@
+h1{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* margin-left: 37rem;
+    margin-top: 14rem; */
+}
+#greetBtn{
+    border-radius: 20px;
+    padding-inline: 1.75rem;
+    padding-block: 0.75rem;
+    border: solid 2px white;
+}
+#darkBtn{
+    border-radius: 20px;
+    padding-inline: 1.75rem;
+    padding-block: 0.75rem;
+    border: solid 2px white;
+}
+#changeBtn{
+    border-radius: 20px;
+    padding-inline: 1.75rem;
+    padding-block: 0.75rem;
+    border: solid 2px white;
+}
+body{
+    background-color: rgb(255, 255, 255);
+    color:rgb(13, 13, 13);
+}
+input {
+    padding: 10px;
+    margin:10px;
+}
+.darkmode{
+    background-color: black;
+    color: white;
+}
